@@ -1,0 +1,49 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Minesweeper</h1>
+        <div id="difficulty-selector">
+            <button class="difficulty-btn active" data-difficulty="easy">Easy</button>
+            <button class="difficulty-btn" data-difficulty="medium">Medium</button>
+            <button class="difficulty-btn" data-difficulty="hard">Hard</button>
+        </div>
+        <div class="status-bar">
+            <div id="mine-counter">🚩 010</div>
+            <button id="reset-button">🙂</button>
+            <div id="timer">⏰ 000</div>
+        </div>
+        <div id="grid-wrapper">
+            <div id="grid"></div>
+        </div>
+        <div class="mode-selector">
+            <input type="radio" id="mode-mine" name="mode" value="mine" checked>
+            <label for="mode-mine" title="Dig mode">⛏️</label>
+            <input type="radio" id="mode-flag" name="mode" value="flag">
+            <label for="mode-flag" title="Flag mode">🚩</label>
+        </div>
+    </div>
+
+    <div id="modal" class="hidden">
+        <div class="modal-content">
+            <h2 id="modal-message"></h2>
+            <button id="modal-reset-button">Play Again</button>
+        </div>
+    </div>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "canvas-confetti": "https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.module.mjs"
+      }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
